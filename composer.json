@@ -1,0 +1,67 @@
+{
+    "name": "fanzly/whatsapp",
+    "description": "Professional PHP & Laravel package for Fanzly.net WhatsApp Messaging, Campaigns, and OTP Verification API with a bilingual single-page UI and registration shortcodes.",
+    "keywords": [
+        "fanzly",
+        "whatsapp",
+        "otp",
+        "laravel",
+        "php",
+        "campaigns",
+        "verification",
+        "shortcode"
+    ],
+    "homepage": "https://fanzly.net",
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "Fanzly SDK",
+            "email":"support@fanzly.net",
+            "homepage": "https://fanzly.net"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/Dev-3bdulrahman/fanzly-whatsapp/issues",
+        "source": "https://github.com/Dev-3bdulrahman/fanzly-whatsapp"
+    },
+    "require": {
+        "php": "^8.2",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "suggest": {
+        "illuminate/support": "Required for Laravel integration (^10.0|^11.0|^12.0)"
+    },
+    "autoload": {
+        "psr-4": {
+            "Fanzly\\WhatsApp\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Fanzly\\WhatsApp\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Fanzly\\WhatsApp\\Laravel\\FanzlyServiceProvider"
+            ],
+            "aliases": {
+                "Fanzly": "Fanzly\\WhatsApp\\Laravel\\Facades\\Fanzly"
+            }
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
